@@ -19,11 +19,8 @@
 </p>
 
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg"
-       width="55" height="55" alt="Microsoft Azure" title="Microsoft Azure" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg"
-       width="55" height="55" alt="AWS" title="Amazon Web Services" />
+  <img src="https://skillicons.dev/icons?i=azure,aws&theme=dark" 
+       alt="Azure and AWS" />
 </p>
 
 <br>
